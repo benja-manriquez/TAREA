@@ -15,13 +15,13 @@ while True:
     opc=input('Seleccione una opción (1-5): ')
 
     if opc=='1':
-        pass
+        print(f'Cupos disponibles: {cupos_disponibles}')
     elif opc=='2':
         pass
     elif opc=='3':
         pass
     elif opc=='4':
-        pass
+        print(f'Total de reservas activas en la sesion: {historial_reservas}')
     elif opc=='5':
         print('Gracias por utilizar nuestro software, hasta la próxima.')
         break
