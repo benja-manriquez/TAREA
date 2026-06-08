@@ -17,7 +17,20 @@ while True:
     if opc=='1':
         print(f'Cupos disponibles: {cupos_disponibles}')
     elif opc=='2':
-        pass
+        while True:
+            try:
+                cantidad_reserva=int(input('Ingrese la cantidad de cupos a reservar: '))
+                if cantidad_reserva<=0:
+                    print('ERROR! la cantidad a reservar debe ser mayor a 0.')
+                elif cantidad_reserva>cupos_disponibles:
+                    print(f'ERROR! no puedes superar la cantidad de cupos: {cupos_disponibles}')
+                else:
+                    cupos_disponibles-=cantidad_reserva
+                    historial_reservas+=cantidad_reserva
+                    print('Reserva exitosa!')
+                    break
+            except:
+                print('ERROR! debe ingresar un numero entero.')
     elif opc=='3':
         pass
     elif opc=='4':
