@@ -32,7 +32,20 @@ while True:
             except:
                 print('ERROR! debe ingresar un numero entero.')
     elif opc=='3':
-        pass
+        while True:
+            try:
+                cantidad_cancelar=int(input('Ingrese la cantidad de cupos a cancelar'))
+                if cantidad_cancelar<=0:
+                    print('ERROR! la cantidad a cancelar debe ser mayor a 0')
+                elif cupos_disponibles+cantidad_cancelar>cap_max:
+                    print('ERROR! no se puede exceder el limite de capacidad')
+                else:
+                    cupos_disponibles+=cantidad_cancelar
+                    historial_reservas-=cantidad_cancelar
+                    print('Exito!')
+                    break
+            except:
+                print('ERROR! debe ingresar un numero entero')
     elif opc=='4':
         print(f'Total de reservas activas en la sesion: {historial_reservas}')
     elif opc=='5':
